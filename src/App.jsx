@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { CheckCircle2, Circle, Trash2, Plus, ClipboardList, Tag } from 'lucide-react';
 
 const CATEGORIES = ['All', 'Work', 'Personal', 'Shopping', 'Others'];

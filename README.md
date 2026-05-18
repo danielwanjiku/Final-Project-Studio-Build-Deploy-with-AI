@@ -3,7 +3,7 @@
 An elegant, minimalistic, and modern Todo interface featuring live progress tracking, category organization, and browser persistence. Built using React, Tailwind CSS, and Vite.
 
 ## 🚀 Live Demo
-[View Live Application](YOUR_DEPLOYED_GITHUB_PAGES_URL_HERE)
+[View Live Application](https://danielwanjiku.github.io/Final-Project-Studio-Build-Deploy-with-AI/)
 
 ## ✨ Features
 - **Task Management:** Seamlessly add, mark complete, and clear tasks.
